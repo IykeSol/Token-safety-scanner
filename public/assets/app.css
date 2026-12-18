@@ -72,7 +72,8 @@ body {
   font-feature-settings: "ss01", "cv11";
 }
 
-main { flex: 1; }
+main { flex: 1; min-width: 0; }
+html, body { overflow-x: clip; }
 a { color: inherit; }
 button { font: inherit; color: inherit; cursor: pointer; }
 svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
@@ -404,7 +405,7 @@ body.has-report .narrow { max-width: 1180px; }
 
 /* ---------------------------------------------------------------- responsive */
 @media (max-width: 980px) {
-  .report { display: flex; flex-direction: column; }
+  .report { display: flex; flex-direction: column; align-items: stretch; }
   .report > .col { display: contents; }
   .token-head { order: 1; } .o-verdict { order: 2; } .o-market { order: 3; } .o-sim { order: 4; }
   .o-checks { order: 5; } .o-chart { order: 6; } .o-holders { order: 7; } .o-sources { order: 8; }
@@ -420,7 +421,8 @@ body.has-report .narrow { max-width: 1180px; }
   .chain-select { border-right: 0; flex: 1; background: var(--surface-2); border-radius: 9px; }
   .chain-select select { width: 100%; }
   .search-input { order: -1; flex-basis: 100%; }
-  .search-input input { min-height: 44px; }
+  .search-input input { min-height: 44px; font-size: 16px; }
+  .chain-select select { font-size: 16px; }
   .btn-primary { flex: 1; }
   .verdict { grid-template-columns: 1fr; justify-items: start; gap: 16px; }
   .check { grid-template-columns: 20px 1fr; }
