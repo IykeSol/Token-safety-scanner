@@ -333,7 +333,7 @@
             <h2>${esc(v.summary)}</h2>
             <div class="counts">
               <span><i style="background:var(--danger)"></i>${v.counts.fail} failed</span>
-              <span><i style="background:var(--caution)"></i>${v.counts.warn} warnings</span>
+              <span><i style="background:var(--caution)"></i>${v.counts.warn} warning${v.counts.warn === 1 ? "" : "s"}</span>
               <span><i style="background:var(--safe)"></i>${v.counts.pass} passed</span>
             </div>
           </div>
